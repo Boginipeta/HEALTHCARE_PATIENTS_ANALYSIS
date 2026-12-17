@@ -29,7 +29,7 @@ FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
 LINES TERMINATED BY '\n'
 IGNORE 1 LINES;
 
-select count(*) from petients;
+select count(*) from patients;
 
 -- Q1. Row count and basic profile
 SELECT COUNT(*) AS total_patients,
